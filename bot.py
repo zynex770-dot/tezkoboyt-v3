@@ -18,7 +18,7 @@ from telegram.ext import (
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CHANNEL = "@tezkoboyt_news"
 CHANNEL_URL = "https://t.me/tezkoboyt_news"
-WEB_APP_URL = "https://zynex770-dot.github.io/tezkoboyt-v3/"
+WEB_APP_URL = "https://zynex770-dot.github.io/tezkoboyt-v3/?v=2"
 
 logging.basicConfig(level=logging.INFO)
 
